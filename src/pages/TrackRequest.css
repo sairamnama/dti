@@ -1,0 +1,131 @@
+.track-request-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.requests-tracker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.track-id {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.self-collect-panel {
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  background: #f8fafc;
+  border-left: 4px solid var(--primary-color);
+}
+
+.self-collect-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.self-collect-header h4 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.sc-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.sc-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sc-value {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.text-accent {
+  color: var(--accent-color);
+}
+
+.sc-subtext {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.sc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.sc-link:hover {
+  text-decoration: underline;
+}
+
+.interactive-map-card {
+  margin-top: 1.5rem;
+  height: 140px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+.interactive-map-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  border-color: #cbd5e1;
+}
+
+.map-icon-bounce {
+  animation: mapBounce 2s infinite ease-in-out;
+}
+
+@keyframes mapBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.copy-btn {
+  background: #f1f5f9;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 6px;
+  color: #64748b;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copy-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+@media (max-width: 640px) {
+  .self-collect-content {
+    grid-template-columns: 1fr !important;
+  }
+}

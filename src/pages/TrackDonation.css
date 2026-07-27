@@ -1,0 +1,125 @@
+.track-donation-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.donations-tracker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.track-card {
+  padding: 2.5rem;
+  border-radius: 40px !important;
+}
+
+.track-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.track-info-main h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+  color: var(--text-primary);
+}
+
+.track-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.track-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 18px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--clay-shadow-inner);
+}
+
+.badge-completed { background: #ecfdf5; color: #059669; }
+.badge-current { background: #fffbeb; color: #d97706; }
+.badge-pending { background: #f1f5f9; color: #94a3b8; }
+.badge-expired { background: #fef2f2; color: #dc2626; }
+
+.tracking-stepper-container {
+  padding: 2rem;
+  margin: 2rem 0;
+  background: #f8fafc;
+}
+
+.track-footer-info {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.info-label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.info-value {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.empty-state-track {
+  text-align: center;
+  padding: 5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.empty-icon {
+  color: var(--primary-color);
+  opacity: 0.2;
+}
+
+.empty-state-track h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.empty-state-track p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .track-card {
+    padding: 1.5rem;
+  }
+  
+  .track-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .track-status-badge {
+    align-self: stretch;
+    justify-content: center;
+  }
+}

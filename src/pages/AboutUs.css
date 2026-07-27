@@ -1,0 +1,341 @@
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-section {
+  margin-bottom: 4rem;
+}
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  max-width: 800px;
+}
+
+/* Impact Grid */
+.impact-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+}
+
+.impact-card {
+  padding: 1.8rem;
+  text-align: center;
+}
+
+.impact-card-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  background: #fee2e2;
+  color: #dc2626;
+  box-shadow: var(--clay-shadow-inner);
+}
+
+.impact-value {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.impact-card p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Solution Flow */
+.solution-flow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+}
+
+.flow-step {
+  flex: 1;
+  min-width: 180px;
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.flow-number {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  opacity: 0.5;
+}
+
+.flow-icon {
+  color: var(--primary-color);
+  margin-bottom: 0.8rem;
+}
+
+.flow-step h4 {
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+}
+
+.flow-step p {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.flow-arrow {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* Smart Food Flow */
+.food-flow-container {
+  margin-top: 1rem;
+}
+
+.food-flow-tabs {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.food-flow-tab {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--white);
+  color: var(--text-secondary);
+  box-shadow: var(--clay-shadow-inner);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.food-flow-tab.active {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.tab-emoji {
+  font-size: 1.3rem;
+}
+
+.food-flow-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 2rem;
+  border-radius: 25px;
+  margin-bottom: 2rem;
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.food-flow-detail:hover {
+  transform: none !important;
+}
+
+.flow-detail-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.flow-detail-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.2rem;
+}
+
+.flow-detail-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.flow-detail-content p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Visual Flow Diagram */
+.flow-diagram {
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.diagram-node {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 1rem 1.5rem;
+  border-radius: 20px;
+  background: var(--white);
+  box-shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff;
+}
+
+.diagram-node span {
+  font-size: 2rem;
+}
+
+.diagram-node strong {
+  font-size: 0.9rem;
+}
+
+.diagram-node small {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.diagram-node.good { border: 2px solid var(--primary-color); }
+.diagram-node.humans { border: 2px solid #22c55e; }
+.diagram-node.animals { border: 2px solid #f59e0b; }
+.diagram-node.decomp { border: 2px solid #6366f1; }
+
+.diagram-arrow {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin: 0.8rem 0;
+}
+
+.diagram-check {
+  display: inline-block;
+  background: var(--primary-color);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.diagram-branches {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 0.5rem;
+}
+
+.diagram-branch {
+  text-align: center;
+}
+
+.diagram-arrow-small {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+}
+
+/* Quote */
+.smart-food-quote {
+  padding: 2rem;
+  text-align: center;
+  border-left: 6px solid var(--primary-color);
+}
+
+.smart-food-quote:hover {
+  transform: none !important;
+}
+
+.smart-food-quote blockquote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* CTA */
+.about-cta {
+  padding: 3rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.about-cta h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-cta p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .solution-flow {
+    flex-direction: column;
+  }
+
+  .flow-arrow {
+    transform: rotate(90deg);
+  }
+
+  .food-flow-tabs {
+    flex-direction: column;
+  }
+
+  .food-flow-detail {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .diagram-branches {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+}

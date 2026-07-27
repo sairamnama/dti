@@ -1,0 +1,272 @@
+.manage-food-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.mf-stats {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+}
+
+.mf-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.mf-stat-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mf-stat-card h3 {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.mf-stat-card p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+/* Tabs */
+.mf-tabs {
+  display: flex;
+  gap: 0.3rem;
+  padding: 0.4rem;
+  border-radius: 25px !important;
+}
+
+.mf-tabs:hover {
+  transform: none !important;
+}
+
+.mf-tab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.mf-tab.active {
+  background: var(--primary-color);
+  color: white;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.35);
+}
+
+.tab-count {
+  background: rgba(255,255,255,0.2);
+  padding: 0.15rem 0.6rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+}
+
+.mf-tab.active .tab-count {
+  background: rgba(255,255,255,0.25);
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.mb-4 {
+  margin-bottom: 2rem;
+}
+
+/* Grid */
+.mf-grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+/* Cards */
+.manage-food-card {
+  padding: 1.5rem;
+  border-radius: 20px;
+  border-left: 5px solid transparent;
+}
+
+.manage-food-card.status-incoming {
+  border-left-color: #f59e0b;
+}
+
+.manage-food-card.status-accepted {
+  border-left-color: #22c55e;
+}
+
+.manage-food-card.status-delivered {
+  border-left-color: #3b82f6;
+}
+
+.mf-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.mf-card-header h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.mf-card-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.mf-card-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem !important;
+  font-size: 0.85rem !important;
+  border-radius: 14px !important;
+}
+
+.assign-volunteer-wrapper {
+  position: relative;
+}
+
+.volunteer-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 220px;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border-radius: 16px !important;
+}
+
+.volunteer-dropdown:hover {
+  transform: none !important;
+}
+
+.volunteer-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  background: none;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  transition: background 0.2s;
+}
+
+.volunteer-option:hover {
+  background: var(--bg-color);
+}
+
+.volunteer-option small {
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+}
+
+.no-volunteers {
+  padding: 1rem;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.delivered-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.empty-state {
+  padding: 3rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.empty-state:hover {
+  transform: none !important;
+}
+
+@media (max-width: 768px) {
+  .mf-tabs {
+    flex-direction: column;
+  }
+
+  .mf-card-body {
+    grid-template-columns: 1fr;
+  }
+
+  .mf-card-actions {
+    flex-direction: column;
+  }
+
+  .tab-label {
+    display: none;
+  }
+}
+
+.verification-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 100%;
+  gap: 0.8rem;
+}
+
+.btn-verify {
+  height: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+}
+
+.btn-warning {
+  background: var(--warning);
+  color: white;
+}
+
+.incoming-overview {
+  text-align: center;
+}
+
+.overview-stat h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.overview-stat p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+  .verification-actions {
+    grid-template-columns: 1fr;
+  }
+}
